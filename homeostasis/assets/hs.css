@@ -88,7 +88,7 @@ section.block{padding-top:64px;padding-bottom:8px}
 .foot .links a.legal{color:var(--t2);text-decoration:none}
 
 @media (min-width:760px){
-  .wrap{padding:0 32px}
+  .wrap{padding-left:32px;padding-right:32px}
   .cards{grid-template-columns:1fr 1fr}
   .quotes{grid-template-columns:repeat(3,1fr)}
   .steps{grid-template-columns:repeat(3,1fr);gap:28px}
