@@ -143,3 +143,8 @@ section.block{padding-top:64px;padding-bottom:8px}
 .confirm h1{font-size:clamp(40px,10vw,64px);font-weight:800}
 .confirm .sub{margin:16px 0 0;font-size:19px;color:var(--t2);max-width:40ch}
 .confirm .btn{margin-top:28px;width:auto}
+.faq .notice{padding:0 0 18px;max-width:62ch}
+.faq .notice h3{margin:0 0 8px;font-size:17px;font-weight:700;color:var(--ice)}
+.faq .notice p{margin:0 0 10px;color:var(--t2)}
+.faq .notice p:last-child{margin-bottom:0}
+.faq .notice strong{color:var(--ice);font-weight:700}
